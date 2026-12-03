@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#08090D">
+
+    <!-- Cabeçalho -->
+    <LinearLayout
+        android:id="@+id/cabecalho"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="24dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/btnVoltar"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@drawable/fundo_botao_voltar"
+            android:gravity="center"
+            android:text="‹"
+            android:textColor="#FFFFFF"
+            android:textSize="32sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:text="Adicionar Aula"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <!-- Conteúdo em Scroll -->
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="16dp"
+        android:clipToPadding="false"
+        android:fillViewport="true"
+        android:paddingHorizontal="24dp"
+        app:layout_constraintBottom_toTopOf="@id/btnSalvar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/cabecalho">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="16dp">
+
+            <!-- Nome da aula -->
+            <TextView
+                style="@style/TextoRotulo"
+                android:text="Nome da aula" />
+
+            <EditText
+                android:id="@+id/campoNome"
+                style="@style/CampoFormulario"
+                android:hint=""
+                android:inputType="textCapSentences" />
+
+            <!-- Instrutor -->
+            <TextView
+                style="@style/TextoRotulo"
+                android:layout_marginTop="16dp"
+                android:text="Instrutor" />
+
+            <EditText
+                android:id="@+id/campoInstrutor"
+                style="@style/CampoFormulario"
+                android:hint=""
+                android:inputType="textCapWords" />
+
+            <!-- Data -->
+            <TextView
+                style="@style/TextoRotulo"
+                android:layout_marginTop="16dp"
+                android:text="Data" />
+
+            <TextView
+                android:id="@+id/campoData"
+                style="@style/CampoFormulario"
+                android:gravity="center_vertical"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp" />
+
+            <!-- Local -->
+            <TextView
+                style="@style/TextoRotulo"
+                android:layout_marginTop="16dp"
+                android:text="Local" />
+
+            <EditText
+                android:id="@+id/campoLocal"
+                style="@style/CampoFormulario"
+                android:hint=""
+                android:inputType="textCapSentences" />
+
+            <!-- Horários -->
+            <TextView
+                style="@style/TextoRotulo"
+                android:layout_marginTop="16dp"
+                android:text="Horários" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        style="@style/TextoRotulo"
+                        android:layout_marginTop="4dp"
+                        android:text="Início" />
+
+                    <EditText
+                        android:id="@+id/campoInicio"
+                        style="@style/CampoFormulario"
+                        android:layout_marginTop="6dp"
+                        android:inputType="time"
+                        android:text="8:00" />
+
+                </LinearLayout>
+
+                <Space
+                    android:layout_width="14dp"
+                    android:layout_height="1dp" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        style="@style/TextoRotulo"
+                        android:layout_marginTop="4dp"
+                        android:text="Fim" />
+
+                    <EditText
+                        android:id="@+id/campoFim"
+                        style="@style/CampoFormulario"
+                        android:layout_marginTop="6dp"
+                        android:inputType="time"
+                        android:text="9:00" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <!-- Botão Salvar -->
+    <Button
+        android:id="@+id/btnSalvar"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:layout_marginStart="24dp"
+        android:layout_marginEnd="24dp"
+        android:layout_marginBottom="24dp"
+        android:background="@drawable/fundo_botao_salvar"
+        android:backgroundTint="#0788FF"
+        android:text="Salvar"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        app:cornerRadius="12dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

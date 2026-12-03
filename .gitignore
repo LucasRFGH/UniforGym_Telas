@@ -1,0 +1,31 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Kotlin
+.kotlin/
+
+# Arquivos locais (caminho do SDK de cada máquina)
+local.properties
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# APKs / bundles gerados
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Chaves de assinatura
+*.jks
+*.keystore

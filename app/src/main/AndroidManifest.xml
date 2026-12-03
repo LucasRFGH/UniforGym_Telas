@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.UniforGym_Telas">
+
+        <!-- Splash / Inicial -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Main -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Autenticação -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".CadastroActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".RecuperarSenhaActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".AlterarSenhaActivity"
+            android:exported="false" />
+
+        <!-- Perfil e Configurações -->
+        <activity
+            android:name=".PerfilActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".EditarPerfilActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ConfiguracoesActivity"
+            android:exported="false" />
+
+        <!-- Mensagens e Chat -->
+        <activity
+            android:name=".ConversasActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ChatIndividualActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ChatBotActivity"
+            android:exported="false" />
+
+        <!-- Treinos e Exercícios -->
+        <activity
+            android:name=".MeusTreinosActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".TreinoDetalheActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ExerciciosDisponiveisActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".MeusTreinosProfActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".AdicionarExercicioProfActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".EditarExercicioProfActivity"
+            android:exported="false" />
+
+        <!-- Telas Principais (Aluno / Professor) -->
+        <activity
+            android:name=".TelaInicialActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".TelaInicialProfActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".CriarPublicacaoActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ComentarioActivity"
+            android:exported="false" />
+
+        <!-- Aulas -->
+        <activity
+            android:name=".AulasActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".AulasProfActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".AulasDetalhesActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".AdicionarAulaActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".EditarAulaActivity"
+            android:exported="false" />
+
+        <!-- Notificações -->
+        <activity
+            android:name=".EnviarNotificacaoActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".NotificacoesActivity"
+            android:exported="false" />
+
+        <!-- Componentes e Utilidades -->
+        <activity
+            android:name=".BarraNavegacaoActivity"
+            android:exported="false" />
+
+    </application>
+
+</manifest>
