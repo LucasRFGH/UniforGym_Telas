@@ -67,7 +67,7 @@ O **UniforGym** é um aplicativo mobile nativo que facilita a rotina de quem tre
 
 1. **Clone o repositório**
    ```bash
-   git clone https://github.com/SEU_USUARIO/UniforGym_Telas.git
+   git clone https://github.com/LucasRFGH/UniforGym_Telas.git
    ```
 2. **Abra no Android Studio:** `File > Open` e selecione a pasta `UniforGym_Telas`.
 3. **Aguarde o Gradle Sync** terminar (o Android Studio baixa as dependências sozinho e cria o `local.properties` com o caminho do seu SDK).
